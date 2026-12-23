@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+  <rect width="760" height="460" fill="#ffffff"/>
+  <text x="380" y="30" text-anchor="middle" font-size="18" font-weight="bold">Модуль 3.1 — LDR + LED на ESP32-S3</text>
+
+  <!-- ESP32 board -->
+  <rect x="40" y="70" width="170" height="330" rx="10" fill="#1f3b5c" stroke="#0d1e30" stroke-width="2"/>
+  <text x="125" y="100" text-anchor="middle" fill="#fff" font-weight="bold" font-size="16">ESP32-S3</text>
+  <text x="125" y="118" text-anchor="middle" fill="#cfe0f2" font-size="11">DevKit</text>
+
+  <!-- pins -->
+  <g fill="#fff" font-size="13">
+    <circle cx="210" cy="150" r="5" fill="#e33"/>
+    <text x="198" y="155" text-anchor="end">3V3</text>
+    <circle cx="210" cy="230" r="5" fill="#f5b400"/>
+    <text x="198" y="228" text-anchor="end">GPIO7</text>
+    <text x="198" y="243" text-anchor="end" font-size="10" fill="#cfe0f2">ADC1_CH6</text>
+    <circle cx="210" cy="310" r="5" fill="#3b3"/>
+    <text x="198" y="315" text-anchor="end">GPIO5</text>
+    <circle cx="210" cy="370" r="5" fill="#888"/>
+    <text x="198" y="375" text-anchor="end">GND</text>
+  </g>
+
+  <!-- 3V3 rail -->
+  <line x1="210" y1="150" x2="400" y2="150" stroke="#e33" stroke-width="3"/>
+  <!-- GND rail -->
+  <line x1="210" y1="370" x2="680" y2="370" stroke="#555" stroke-width="3"/>
+
+  <!-- LDR (vertical, 150 -> 200) -->
+  <line x1="400" y1="150" x2="400" y2="165" stroke="#333" stroke-width="2"/>
+  <circle cx="400" cy="185" r="22" fill="#fff6d6" stroke="#333" stroke-width="2"/>
+  <path d="M390 172 l6 4 -6 4 6 4 -6 4 6 4" fill="none" stroke="#a33" stroke-width="2"/>
+  <line x1="360" y1="160" x2="376" y2="174" stroke="#f5b400" stroke-width="2"/>
+  <line x1="352" y1="172" x2="368" y2="186" stroke="#f5b400" stroke-width="2"/>
+  <text x="432" y="182" font-weight="bold">LDR</text>
+  <text x="432" y="198" font-size="11" fill="#555">фоторезистор</text>
+  <line x1="400" y1="207" x2="400" y2="230" stroke="#333" stroke-width="2"/>
+
+  <!-- divider node -->
+  <circle cx="400" cy="230" r="5" fill="#f5b400" stroke="#333"/>
+  <line x1="210" y1="230" x2="400" y2="230" stroke="#f5b400" stroke-width="3"/>
+  <text x="300" y="222" text-anchor="middle" font-size="11" fill="#7a5a00">Vout = 3.3·R/(R+R_LDR)</text>
+
+  <!-- 10k resistor (vertical 230 -> 370) -->
+  <line x1="400" y1="230" x2="400" y2="242" stroke="#333" stroke-width="2"/>
+  <rect x="388" y="242" width="24" height="52" fill="#f0e2c4" stroke="#333" stroke-width="2"/>
+  <text x="422" y="264" font-weight="bold">R = 10 кОм</text>
+  <text x="422" y="280" font-size="11" fill="#555">(підтяжка до GND)</text>
+  <line x1="400" y1="294" x2="400" y2="370" stroke="#333" stroke-width="2"/>
+
+  <!-- LED branch: GPIO5 -> 220R -> LED -> GND -->
+  <path d="M210 310 H390 A10 10 0 0 1 410 310 H540" fill="none" stroke="#3b3" stroke-width="3"/>
+  <line x1="540" y1="310" x2="560" y2="310" stroke="#333" stroke-width="2"/>
+  <rect x="560" y="298" width="50" height="24" fill="#f0e2c4" stroke="#333" stroke-width="2"/>
+  <text x="585" y="290" text-anchor="middle" font-weight="bold">220 Ом</text>
+  <line x1="610" y1="310" x2="680" y2="310" stroke="#333" stroke-width="2"/>
+  <!-- LED vertical 310 -> 370 -->
+  <polygon points="668,322 692,322 680,342" fill="#e33" stroke="#333" stroke-width="2"/>
+  <line x1="668" y1="342" x2="692" y2="342" stroke="#333" stroke-width="2"/>
+  <line x1="680" y1="310" x2="680" y2="322" stroke="#333" stroke-width="2"/>
+  <line x1="680" y1="342" x2="680" y2="370" stroke="#333" stroke-width="2"/>
+  <line x1="698" y1="326" x2="712" y2="316" stroke="#e33" stroke-width="2"/>
+  <line x1="700" y1="336" x2="714" y2="326" stroke="#e33" stroke-width="2"/>
+  <text x="702" y="350" font-weight="bold">LED</text>
+  <text x="640" y="330" font-size="10" fill="#555">A</text>
+  <text x="640" y="356" font-size="10" fill="#555">K</text>
+
+  <!-- legend -->
+  <g font-size="12" fill="#333">
+    <text x="240" y="410">Темно → R_LDR ↑ → Vout ↓ → raw ↓ → LED ON  (SMA &lt; 1500)</text>
+    <text x="240" y="428">Світло → R_LDR ↓ → Vout ↑ → raw ↑ → LED OFF (SMA &gt; 1800)</text>
+    <text x="240" y="446" fill="#777">Класичний ESP32: ADC1_CH6 = GPIO34. LED розвернути від LDR, щоб не світив на нього.</text>
+  </g>
+</svg>
