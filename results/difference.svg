@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Нелінійність АЦП: U_cali − U_manual">
+<rect width="860" height="460" fill="#ffffff"/>
+<text x="80.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Нелінійність АЦП: U_cali − U_manual</text>
+<text x="80.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Якби АЦП був лінійним, це була б пряма</text>
+<path d="M80 390.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="394.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">−200</text>
+<path d="M80 332.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="336.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">−150</text>
+<path d="M80 274.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="278.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">−100</text>
+<path d="M80 216.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="220.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">−50</text>
+<path d="M80 158.0H820" stroke="#c2c2c2" fill="none"/>
+<text x="70.0" y="162.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<path d="M80 100.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="104.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">50</text>
+<text x="80.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<text x="172.5" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">512</text>
+<text x="265.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1024</text>
+<text x="357.6" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1536</text>
+<text x="450.1" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2048</text>
+<text x="542.6" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2560</text>
+<text x="635.1" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">3072</text>
+<text x="727.7" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">3584</text>
+<text x="820.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4095</text>
+<text x="450.0" y="444.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">RAW</text>
+<text x="70.0" y="86.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">мВ</text>
+<path d="M80.0 158.0L80.2 158.9L80.4 158.7L80.9 158.0L81.1 157.8L81.3 158.7L90.3 153.2L108.2 146.1L115.6 143.8L122.1 141.5L127.3 139.6L131.1 139.6L131.3 139.3L131.7 138.9L131.9 138.6L132.9 137.2L133.1 138.2L140.5 136.0L158.2 132.4L161.7 131.6L175.1 128.9L175.6 129.3L176.0 128.9L176.5 129.3L178.5 129.2L182.3 129.1L200.7 128.2L212.1 125.6L212.3 125.4L212.5 125.2L212.6 124.9L214.3 127.6L219.0 126.3L239.0 124.6L250.0 125.9L267.8 125.9L279.9 124.7L280.6 126.1L280.9 126.8L281.3 126.3L281.5 124.9L290.2 126.9L329.6 125.4L333.5 125.1L339.0 125.3L383.0 124.8L397.1 123.5L405.5 123.7L410.3 123.3L410.5 123.1L411.1 123.5L412.1 123.4L412.9 123.7L438.7 122.7L439.4 120.8L440.0 122.4L440.3 121.9L443.6 121.3L446.8 121.9L475.9 120.4L504.8 120.4L507.2 121.0L528.2 121.5L555.6 123.2L570.3 124.7L574.6 126.2L575.7 126.1L575.9 124.7L576.2 124.2L590.9 125.8L592.5 128.3L600.4 130.0L648.3 148.0L653.7 150.6L696.2 182.4L704.3 188.4L742.8 234.4L753.0 248.5L786.6 307.5L820.0 381.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="475.9" cy="120.4" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="475.9" y="108.4" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">+32 мВ</text>
+<circle cx="820.0" cy="381.9" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="808.0" y="385.9" font-size="13" fill="#191919" text-anchor="end" font-weight="600">−193 мВ</text>
+</svg>

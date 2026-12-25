@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 640" width="1000" height="640" font-family="Segoe UI, Arial, sans-serif" role="img" aria-label="Підключення потенціометра до ESP32-S3: 3V3, GPIO4, GND">
+<rect width="1000" height="640" fill="#fff"/>
+<text x="40" y="52" font-size="24" font-weight="700" fill="#1b1b1b">Потенціометр → ESP32-S3</text>
+<text x="40" y="80" font-size="15" fill="#555">Крайні виводи: 3V3 і GND, середній: GPIO4</text>
+<rect x="120" y="328" width="800" height="254" rx="8" fill="#20252B"/>
+<rect x="92" y="392" width="62" height="46" rx="6" fill="#B8BEC5"/><rect x="92" y="470" width="62" height="46" rx="6" fill="#B8BEC5"/>
+<text x="168" y="420" font-size="13" fill="#AEB6BF">USB-C</text><text x="168" y="498" font-size="13" fill="#AEB6BF">USB-C</text>
+<rect x="640" y="396" width="200" height="126" rx="4" fill="#9AA1A8"/><text x="740" y="455" text-anchor="middle" font-size="18" font-weight="700" fill="#20252B">ESP32-S3</text><text x="740" y="478" text-anchor="middle" font-size="14" fill="#20252B">N16R8</text>
+<rect x="840" y="396" width="110" height="126" fill="#2F353C"/><text x="895" y="464" text-anchor="middle" font-size="13" fill="#AEB6BF">антена</text>
+<circle cx='142' cy='348' r='9' fill='#222222' stroke='#fff' stroke-width='2'/><text x='142' y='378' text-anchor='middle' font-size='16' font-weight='700' fill='#fff'>GND</text>
+<circle cx='142' cy='562' r='5' fill='#C9B037'/><text x='142' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>GND</text>
+<circle cx='178' cy='348' r='5' fill='#C9B037'/><text x='178' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>5VIN</text>
+<circle cx='178' cy='562' r='5' fill='#C9B037'/><text x='178' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>GND</text>
+<circle cx='214' cy='348' r='5' fill='#C9B037'/><text x='214' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>14</text>
+<circle cx='214' cy='562' r='5' fill='#C9B037'/><text x='214' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>19</text>
+<circle cx='250' cy='348' r='5' fill='#C9B037'/><text x='250' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>13</text>
+<circle cx='250' cy='562' r='5' fill='#C9B037'/><text x='250' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>20</text>
+<circle cx='286' cy='348' r='5' fill='#C9B037'/><text x='286' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>12</text>
+<circle cx='286' cy='562' r='5' fill='#C9B037'/><text x='286' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>21</text>
+<circle cx='322' cy='348' r='5' fill='#C9B037'/><text x='322' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>11</text>
+<circle cx='322' cy='562' r='5' fill='#C9B037'/><text x='322' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>47</text>
+<circle cx='358' cy='348' r='5' fill='#C9B037'/><text x='358' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>10</text>
+<circle cx='358' cy='562' r='5' fill='#C9B037'/><text x='358' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>48</text>
+<circle cx='394' cy='348' r='5' fill='#C9B037'/><text x='394' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>9</text>
+<circle cx='394' cy='562' r='5' fill='#C9B037'/><text x='394' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>45</text>
+<circle cx='430' cy='348' r='5' fill='#C9B037'/><text x='430' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>46</text>
+<circle cx='430' cy='562' r='5' fill='#C9B037'/><text x='430' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>0</text>
+<circle cx='466' cy='348' r='5' fill='#C9B037'/><text x='466' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>3</text>
+<circle cx='466' cy='562' r='5' fill='#C9B037'/><text x='466' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>35</text>
+<circle cx='502' cy='348' r='5' fill='#C9B037'/><text x='502' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>8</text>
+<circle cx='502' cy='562' r='5' fill='#C9B037'/><text x='502' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>36</text>
+<circle cx='538' cy='348' r='5' fill='#C9B037'/><text x='538' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>18</text>
+<circle cx='538' cy='562' r='5' fill='#C9B037'/><text x='538' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>37</text>
+<circle cx='574' cy='348' r='5' fill='#C9B037'/><text x='574' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>17</text>
+<circle cx='574' cy='562' r='5' fill='#C9B037'/><text x='574' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>38</text>
+<circle cx='610' cy='348' r='5' fill='#C9B037'/><text x='610' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>16</text>
+<circle cx='610' cy='562' r='5' fill='#C9B037'/><text x='610' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>39</text>
+<circle cx='646' cy='348' r='5' fill='#C9B037'/><text x='646' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>15</text>
+<circle cx='646' cy='562' r='5' fill='#C9B037'/><text x='646' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>40</text>
+<circle cx='682' cy='348' r='5' fill='#C9B037'/><text x='682' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>7</text>
+<circle cx='682' cy='562' r='5' fill='#C9B037'/><text x='682' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>41</text>
+<circle cx='718' cy='348' r='5' fill='#C9B037'/><text x='718' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>6</text>
+<circle cx='718' cy='562' r='5' fill='#C9B037'/><text x='718' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>42</text>
+<circle cx='754' cy='348' r='5' fill='#C9B037'/><text x='754' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>5</text>
+<circle cx='754' cy='562' r='5' fill='#C9B037'/><text x='754' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>2</text>
+<circle cx='790' cy='348' r='9' fill='#D99A00' stroke='#fff' stroke-width='2'/><text x='790' y='378' text-anchor='middle' font-size='16' font-weight='700' fill='#fff'>4</text>
+<circle cx='790' cy='562' r='5' fill='#C9B037'/><text x='790' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>1</text>
+<circle cx='826' cy='348' r='5' fill='#C9B037'/><text x='826' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>RST</text>
+<circle cx='826' cy='562' r='5' fill='#C9B037'/><text x='826' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>RX</text>
+<circle cx='862' cy='348' r='9' fill='#D62828' stroke='#fff' stroke-width='2'/><text x='862' y='378' text-anchor='middle' font-size='16' font-weight='700' fill='#fff'>3V3</text>
+<circle cx='862' cy='562' r='5' fill='#C9B037'/><text x='862' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>TX</text>
+<circle cx='898' cy='348' r='5' fill='#C9B037'/><text x='898' y='376' text-anchor='middle' font-size='12' fill='#AEB6BF'>3V3</text>
+<circle cx='898' cy='562' r='5' fill='#C9B037'/><text x='898' y='545' text-anchor='middle' font-size='12' fill='#AEB6BF'>GND</text>
+
+<g fill="none" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<path d="M520 212V296H142V338" stroke="#222222"/><path d="M560 212V270H790V338" stroke="#F2B705"/><path d="M600 212V228H862V338" stroke="#D62828"/></g>
+<g stroke="#8A9097" stroke-width="6"><path d="M520 180V212M560 180V212M600 180V212"/></g>
+<rect x="500" y="136" width="120" height="50" rx="6" fill="#2B6CB0"/><circle cx="560" cy="106" r="58" fill="#3B82C4"/><circle cx="560" cy="106" r="28" fill="#E5E7EB" stroke="#8A9097" stroke-width="2"/><path d="M560 106L576 86" stroke="#333" stroke-width="4" stroke-linecap="round"/>
+<text x="640" y="104" font-size="18" font-weight="700" fill="#1b1b1b">Потенціометр ~10 кОм</text>
+<text x="640" y="219" font-size="15" font-weight="700" fill="#D62828">3V3</text>
+<text x="600" y="261" font-size="15" font-weight="700" fill="#9A6B00">сигнал → 4</text>
+<text x="300" y="287" font-size="15" font-weight="700" fill="#222">GND</text>
+<text x="120" y="616" font-size="15" fill="#B42318">5VIN не підключати: вхід ADC розрахований максимум на 3,3 В</text>
+</svg>

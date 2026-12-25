@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Похибка між U_manual і U_cali">
+<rect width="860" height="460" fill="#ffffff"/>
+<text x="80.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Похибка між U_manual і U_cali</text>
+<text x="80.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Лише точки, де U_cali не менша за 100 мВ</text>
+<path d="M80 390.0H820" stroke="#c2c2c2" fill="none"/>
+<text x="70.0" y="394.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<path d="M80 317.5H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="321.5" font-size="12" fill="#666666" text-anchor="end" font-weight="400">2</text>
+<path d="M80 245.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="249.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">4</text>
+<path d="M80 172.5H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="176.5" font-size="12" fill="#666666" text-anchor="end" font-weight="400">6</text>
+<path d="M80 100.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="104.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">8</text>
+<text x="80.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<text x="172.5" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">512</text>
+<text x="265.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1024</text>
+<text x="357.6" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1536</text>
+<text x="450.1" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2048</text>
+<text x="542.6" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2560</text>
+<text x="635.1" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">3072</text>
+<text x="727.7" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">3584</text>
+<text x="820.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4095</text>
+<text x="450.0" y="444.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">RAW</text>
+<text x="70.0" y="86.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">%</text>
+<path d="M108.2 116.0L115.6 130.4L122.1 134.4L127.3 136.6L131.1 153.3L131.3 151.1L131.7 147.5L131.9 145.7L132.9 134.8L133.1 146.4L140.5 151.1L158.2 174.3L161.7 176.9L175.1 187.4L175.6 191.3L176.0 189.2L176.5 193.5L178.5 196.1L182.3 202.6L200.7 225.1L212.1 226.2L212.3 225.1L212.5 224.3L212.6 223.2L214.3 237.8L219.0 237.0L239.0 248.3L250.0 262.4L267.8 274.0L279.9 276.9L280.6 282.0L280.9 284.5L281.3 283.1L281.5 278.7L290.2 289.2L329.6 300.8L333.5 301.2L339.0 303.7L383.0 315.0L397.1 315.3L405.5 317.5L410.3 317.9L410.5 317.5L411.1 318.6L412.1 318.6L412.9 318.9L438.7 322.6L439.4 318.6L440.0 321.9L440.3 321.1L443.6 320.8L446.8 322.2L475.9 324.8L504.8 329.1L507.2 330.2L528.2 333.8L555.6 339.6L570.3 342.9L574.6 345.4L575.7 345.4L575.9 343.6L576.2 342.9L590.9 346.1L592.5 349.8L600.4 352.7L648.3 377.7L653.7 380.9L696.2 362.1L704.3 355.6L742.8 307.4L753.0 293.2L786.6 235.2L820.0 164.9" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="653.7" cy="380.9" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="653.7" y="346.9" font-size="13" fill="#191919" text-anchor="middle" font-weight="600">0.25 %</text>
+<circle cx="820.0" cy="164.9" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="808.0" y="168.9" font-size="13" fill="#191919" text-anchor="end" font-weight="600">6.21 %</text>
+</svg>

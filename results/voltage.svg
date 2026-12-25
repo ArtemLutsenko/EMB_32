@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 460" width="860" height="460" font-family="system-ui, Segoe UI, Arial, sans-serif" role="img" aria-label="Напруга за формулою і за калібруванням">
+<rect width="860" height="460" fill="#ffffff"/>
+<text x="80.0" y="32.0" font-size="18" fill="#191919" text-anchor="start" font-weight="600">Напруга за формулою і за калібруванням</text>
+<text x="80.0" y="54.0" font-size="13" fill="#666666" text-anchor="start" font-weight="400">Залежність від RAW</text>
+<path d="M80 390.0H820" stroke="#c2c2c2" fill="none"/>
+<text x="70.0" y="394.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">0</text>
+<path d="M80 348.6H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="352.6" font-size="12" fill="#666666" text-anchor="end" font-weight="400">500</text>
+<path d="M80 307.1H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="311.1" font-size="12" fill="#666666" text-anchor="end" font-weight="400">1000</text>
+<path d="M80 265.7H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="269.7" font-size="12" fill="#666666" text-anchor="end" font-weight="400">1500</text>
+<path d="M80 224.3H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="228.3" font-size="12" fill="#666666" text-anchor="end" font-weight="400">2000</text>
+<path d="M80 182.9H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="186.9" font-size="12" fill="#666666" text-anchor="end" font-weight="400">2500</text>
+<path d="M80 141.4H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="145.4" font-size="12" fill="#666666" text-anchor="end" font-weight="400">3000</text>
+<path d="M80 100.0H820" stroke="#e7e7e7" fill="none"/>
+<text x="70.0" y="104.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">3500</text>
+<text x="80.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">0</text>
+<text x="172.5" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">512</text>
+<text x="265.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1024</text>
+<text x="357.6" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">1536</text>
+<text x="450.1" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2048</text>
+<text x="542.6" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">2560</text>
+<text x="635.1" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">3072</text>
+<text x="727.7" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">3584</text>
+<text x="820.0" y="412.0" font-size="12" fill="#666666" text-anchor="middle" font-weight="400">4095</text>
+<text x="450.0" y="444.0" font-size="13" fill="#666666" text-anchor="middle" font-weight="400">RAW</text>
+<text x="70.0" y="86.0" font-size="12" fill="#666666" text-anchor="end" font-weight="400">мВ</text>
+<path d="M80 74H102" stroke="#257de0" stroke-width="2"/>
+<text x="110.0" y="78.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">U_manual (формула)</text>
+<path d="M310 74H332" stroke="#f47230" stroke-width="2"/>
+<text x="340.0" y="78.0" font-size="13" fill="#191919" text-anchor="start" font-weight="400">U_cali (калібрована)</text>
+<path d="M80.0 390.0L80.2 389.9L80.4 389.9L80.9 389.7L81.1 389.6L81.3 389.5L90.3 386.2L108.2 379.6L115.6 376.8L122.1 374.4L127.3 372.5L131.1 371.1L131.3 371.0L131.7 370.9L131.9 370.8L132.9 370.4L133.1 370.4L140.5 367.6L158.2 361.1L161.7 359.8L175.1 354.9L175.6 354.7L176.0 354.5L176.5 354.3L178.5 353.6L182.3 352.2L200.7 345.4L212.1 341.2L212.3 341.1L212.5 341.1L212.6 341.0L214.3 340.4L219.0 338.7L239.0 331.2L250.0 327.2L267.8 320.6L279.9 316.1L280.6 315.9L280.9 315.8L281.3 315.6L281.5 315.6L290.2 312.3L329.6 297.8L333.5 296.3L339.0 294.3L383.0 278.0L397.1 272.8L405.5 269.7L410.3 267.9L410.5 267.9L411.1 267.7L412.1 267.3L412.9 267.0L438.7 257.5L439.4 257.2L440.0 257.0L440.3 256.9L443.6 255.7L446.8 254.5L475.9 243.7L504.8 233.0L507.2 232.1L528.2 224.4L555.6 214.3L570.3 208.8L574.6 207.3L575.7 206.8L575.9 206.8L576.2 206.6L590.9 201.2L592.5 200.6L600.4 197.7L648.3 180.0L653.7 178.0L696.2 162.3L704.3 159.3L742.8 145.1L753.0 141.3L786.6 128.9L820.0 116.6" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M80.0 390.0L80.2 390.0L80.4 389.9L80.9 389.7L81.1 389.6L81.3 389.6L90.3 385.9L108.2 378.7L115.6 375.8L122.1 373.3L127.3 371.2L131.1 369.8L131.3 369.7L131.7 369.5L131.9 369.5L132.9 369.0L133.1 369.0L140.5 366.1L158.2 359.3L161.7 357.9L175.1 352.8L175.6 352.6L176.0 352.5L176.5 352.3L178.5 351.6L182.3 350.1L200.7 343.3L212.1 338.9L212.3 338.8L212.5 338.7L212.6 338.6L214.3 338.2L219.0 336.4L239.0 328.9L250.0 324.9L267.8 318.3L279.9 313.8L280.6 313.6L280.9 313.5L281.3 313.4L281.5 313.2L290.2 310.1L329.6 295.5L333.5 294.0L339.0 292.0L383.0 275.7L397.1 270.4L405.5 267.3L410.3 265.5L410.5 265.4L411.1 265.2L412.1 264.8L412.9 264.6L438.7 254.9L439.4 254.5L440.0 254.4L440.3 254.3L443.6 253.0L446.8 251.9L475.9 241.0L504.8 230.3L507.2 229.5L528.2 221.8L555.6 211.8L570.3 206.5L574.6 205.0L575.7 204.6L575.9 204.4L576.2 204.2L590.9 198.9L592.5 198.5L600.4 195.7L648.3 179.3L653.7 177.5L696.2 164.0L704.3 161.5L742.8 150.5L753.0 147.8L786.6 139.6L820.0 132.6" fill="none" stroke="#f47230" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="820.0" cy="116.6" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="810.0" y="108.6" font-size="13" fill="#191919" text-anchor="end" font-weight="600">3300 мВ</text>
+<circle cx="820.0" cy="132.6" r="4.5" fill="#191919" stroke="#ffffff" stroke-width="2"/>
+<text x="820.0" y="158.6" font-size="13" fill="#191919" text-anchor="end" font-weight="600">3107 мВ</text>
+</svg>
