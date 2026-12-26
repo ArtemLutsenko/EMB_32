@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 800" width="1240" height="800" font-family="Arial, 'Segoe UI', sans-serif" role="img"><title>Схема: два потенціометри, LED і TT-мотор через 2N2222A, ESP32-S3</title>
+<rect width="1240" height="800" fill="#fff"/>
+<text x="40" y="42" font-size="24" fill="#1c2430" text-anchor="start" font-weight="bold">LED і DC-мотор від двох потенціометрів, ESP32-S3</text>
+<text x="40" y="68" font-size="15" fill="#5b6675" text-anchor="start">Крапка на перетині = з'єднання. Усі позначки GND — одна спільна земля.</text>
+<rect x="40" y="130" width="190" height="570" fill="#eef3fb" stroke="#1c2430" stroke-width="2" rx="8"/>
+<text x="135" y="415" font-size="21" fill="#1c2430" text-anchor="middle" font-weight="bold">ESP32-S3</text>
+<text x="135" y="439" font-size="14" fill="#5b6675" text-anchor="middle">живлення: USB</text>
+<text x="222" y="165" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">3V3</text>
+<text x="222" y="225" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">GPIO4 (ADC1_CH3)</text>
+<text x="222" y="365" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">GPIO5 (ADC1_CH4)</text>
+<text x="222" y="505" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">GPIO6 (PWM)</text>
+<text x="222" y="595" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">GPIO7 (PWM)</text>
+<text x="222" y="675" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">GND</text>
+<polyline points="230,160 280,160 280,110 560,110" fill="none" stroke="#e07a00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="290" y="100" font-size="15" fill="#e07a00" text-anchor="start" font-weight="bold">+3V3 (від ESP32-S3)</text>
+<polyline points="390,110 390,170" fill="none" stroke="#e07a00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="390,270 390,292" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="374,292 406,292" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="380,298 400,298" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="386,304 394,304" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="412" y="302" font-size="13" fill="#5b6675" text-anchor="start">GND</text>
+<rect x="379" y="170" width="22" height="100" fill="#fff" stroke="#1c2430" stroke-width="2" rx="0"/>
+<polyline points="230,220 376,220" fill="none" stroke="#2a9d3a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M378,220 l-13,-7 v14 z" fill="#2a9d3a"/>
+<text x="412" y="212" font-size="15" fill="#1c2430" text-anchor="start" font-weight="bold">RP1 10 кОм</text>
+<text x="412" y="232" font-size="14" fill="#5b6675" text-anchor="start">яскравість LED</text>
+<circle cx="390" cy="110" r="5" fill="#e07a00"/>
+<polyline points="560,110 560,310" fill="none" stroke="#e07a00" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="560,410 560,432" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="544,432 576,432" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="550,438 570,438" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="556,444 564,444" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="582" y="442" font-size="13" fill="#5b6675" text-anchor="start">GND</text>
+<rect x="549" y="310" width="22" height="100" fill="#fff" stroke="#1c2430" stroke-width="2" rx="0"/>
+<polyline points="230,360 546,360" fill="none" stroke="#1d6fd1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M548,360 l-13,-7 v14 z" fill="#1d6fd1"/>
+<text x="582" y="352" font-size="15" fill="#1c2430" text-anchor="start" font-weight="bold">RP2 10 кОм</text>
+<text x="582" y="372" font-size="14" fill="#5b6675" text-anchor="start">швидкість мотора</text>
+<polyline points="230,500 300,500" fill="none" stroke="#8e35b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="300" y="489" width="90" height="22" fill="#fff" stroke="#1c2430" stroke-width="2" rx="0"/>
+<text x="345" y="479" font-size="15" fill="#1c2430" text-anchor="middle" font-weight="bold">R1 220 Ом</text>
+<polyline points="390,500 440,500" fill="none" stroke="#8e35b8" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M440,480 L440,520 L476,500 z" fill="#ffd7d7" stroke="#1c2430" stroke-width="2"/>
+<polyline points="478,480 478,520" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="454,476 466,460" fill="none" stroke="#d62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M470,455 l-9,3 l6,6 z" fill="#d62828"/>
+<polyline points="468,476 480,460" fill="none" stroke="#d62828" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M484,455 l-9,3 l6,6 z" fill="#d62828"/>
+<polyline points="478,500 540,500 540,520" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="524,520 556,520" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="530,526 550,526" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="536,532 544,532" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="562" y="530" font-size="13" fill="#5b6675" text-anchor="start">GND</text>
+<text x="495" y="484" font-size="15" fill="#1c2430" text-anchor="start" font-weight="bold">LED1</text>
+<polyline points="230,590 560,590" fill="none" stroke="#a0740a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="560" y="579" width="90" height="22" fill="#fff" stroke="#1c2430" stroke-width="2" rx="0"/>
+<text x="605" y="569" font-size="15" fill="#1c2430" text-anchor="middle" font-weight="bold">R2 1 кОм</text>
+<polyline points="650,590 768,590" fill="none" stroke="#a0740a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="250" y="580" font-size="14" fill="#a0740a" text-anchor="start" font-weight="bold">PWM 1 кГц</text>
+<circle cx="785" cy="590" r="42" fill="#fff" stroke="#1c2430" stroke-width="2"/>
+<polyline points="735,590 768,590" fill="none" stroke="#a0740a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="768,564 768,616" fill="none" stroke="#1c2430" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="768,580 800,560 800,450" fill="none" stroke="#0b8f8f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="768,600 800,620 800,720" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M800,620 l-14,-2 l7,-11 z" fill="#1a1a1a"/>
+<text x="734" y="580" font-size="14" fill="#5b6675" text-anchor="end">Б</text>
+<text x="810" y="548" font-size="14" fill="#5b6675" text-anchor="start">К</text>
+<text x="810" y="646" font-size="14" fill="#5b6675" text-anchor="start">Е</text>
+<text x="840" y="586" font-size="16" fill="#1c2430" text-anchor="start" font-weight="bold">VT1 2N2222A</text>
+<text x="840" y="606" font-size="14" fill="#5b6675" text-anchor="start">NPN, ключ на землю</text>
+<polyline points="800,150 800,315" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="360" r="45" fill="#fff6cf" stroke="#1c2430" stroke-width="2.5"/>
+<text x="800" y="370" font-size="28" fill="#1c2430" text-anchor="middle" font-weight="bold">M</text>
+<polyline points="800,405 800,450" fill="none" stroke="#0b8f8f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="788" y="305" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">M+</text>
+<text x="788" y="428" font-size="14" fill="#1c2430" text-anchor="end" font-weight="bold">M−</text>
+<text x="800" y="266" font-size="14" fill="#1c2430" text-anchor="start"></text>
+<polyline points="800,250 940,250 940,340" fill="none" stroke="#d62828" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="250" r="5" fill="#d62828"/>
+<polyline points="918,340 962,340" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M940,342 L918,380 L962,380 z" fill="#d9dee6" stroke="#1c2430" stroke-width="2"/>
+<polyline points="940,380 940,450 800,450" fill="none" stroke="#0b8f8f" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="450" r="5" fill="#0b8f8f"/>
+<text x="972" y="346" font-size="13" fill="#5b6675" text-anchor="start">катод (смужка) → до «+»</text>
+<text x="972" y="368" font-size="15" fill="#1c2430" text-anchor="start" font-weight="bold">D1 1N4007</text>
+<text x="955" y="398" font-size="13" fill="#5b6675" text-anchor="start">анод</text>
+<text x="860" y="366" font-size="14" fill="#5b6675" text-anchor="start">TT</text>
+<polyline points="800,150 1160,150 1160,400" fill="none" stroke="#d62828" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1160,460 1160,720" fill="none" stroke="#1a1a1a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1126,400 1194,400" fill="none" stroke="#1c2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1144,420 1176,420" fill="none" stroke="#1c2430" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1126,440 1194,440" fill="none" stroke="#1c2430" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="1144,460 1176,460" fill="none" stroke="#1c2430" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="1180" y="388" font-size="22" fill="#d62828" text-anchor="start" font-weight="bold">+</text>
+<text x="1180" y="488" font-size="22" fill="#1c2430" text-anchor="start" font-weight="bold">−</text>
+<text x="1115" y="425" font-size="16" fill="#1c2430" text-anchor="end" font-weight="bold">GB1</text>
+<text x="1115" y="445" font-size="14" fill="#5b6675" text-anchor="end">батарейки ≈5 В</text>
+<text x="815" y="138" font-size="15" fill="#d62828" text-anchor="start" font-weight="bold">+5 В (лише мотор)</text>
+<polyline points="230,670 270,670 270,720" fill="none" stroke="#1a1a1a" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="270,720 1160,720" fill="none" stroke="#1a1a1a" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="800" cy="720" r="5" fill="#1a1a1a"/>
+<text x="540" y="745" font-size="15" fill="#1c2430" text-anchor="middle" font-weight="bold">СПІЛЬНА ЗЕМЛЯ: ESP32-S3 — емітер — «−» батарейок</text>
+<text x="40" y="780" font-size="15" fill="#d62828" text-anchor="start" font-weight="bold">«+» батарейок не з'єднувати з 3V3 чи 5V плати: спільна тільки GND.</text>
+</svg>
