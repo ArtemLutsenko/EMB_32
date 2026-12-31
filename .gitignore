@@ -1,0 +1,14 @@
+# ESP32 (PlatformIO)
+.pio/
+.vscode/
+sdkconfig
+sdkconfig.*
+!sdkconfig.defaults
+managed_components/
+dependencies.lock
+
+# STM32 (CubeIDE)
+Debug/
+Release/
+*.launch
+stm32/.settings/language.settings.xml
